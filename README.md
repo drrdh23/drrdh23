@@ -2,7 +2,7 @@
 
 Étudiante en **réseaux et systèmes informatiques** au **Geneva Institute of Technology** (classe E1A), je construis des bases solides en infrastructure pour m'orienter vers la **cybersécurité**, la **sécurité cloud** et le **DevSecOps**.
 
-**[Portfolio](https://drrdh23.github.io/)** · **[CV (PDF)](https://drrdh23.github.io/CV_Deaa_Rrudhani.pdf)** · **[LinkedIn](https://www.linkedin.com/in/deaa-rrudhani/)** · **[E-mail](mailto:deaa.rrudhani@git.swiss)**
+**[Portfolio](https://drrdh23.github.io/)** · **[CV (PDF)](https://drrdh23.github.io/CV_Deaa_Rrudhani_complet.pdf)** · **[LinkedIn](https://www.linkedin.com/in/deaa-rrudhani/)** · **[E-mail](mailto:deaa.rrudhani@git.swiss)**
 
 ---
 
